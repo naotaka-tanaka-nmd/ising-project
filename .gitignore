@@ -1,0 +1,23 @@
+# Julia: compiled/cache/coverage artifacts
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+*.ji
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+
+# Julia package build/scratch directories
+deps/
+
+# Documentation build output
+docs/build/
+
+# Pluto.jl notebook state
+pluto_state_cache/
+
+# Local editor/OS files
+.vscode/
+.DS_Store
